@@ -1,0 +1,19 @@
+name: Idea
+description: A new game, page, model or improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not paste your ticket numbers, your e-mail address or any other personal data.
+        No method can change the odds of a draw. An idea for a way of picking numbers is welcome as a model that is scored in public like the others.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it would help with

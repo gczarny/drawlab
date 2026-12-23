@@ -1,0 +1,32 @@
+name: Bug report
+description: Something on drawlab.org does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not paste your ticket numbers, your e-mail address or any other personal data.
+        For a security problem, do not open an issue: see SECURITY.md.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page where it happened.
+      placeholder: https://drawlab.org/statistics
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Android, Safari on iPhone, Firefox on Windows
