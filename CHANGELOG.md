@@ -2,9 +2,9 @@
 
 All notable changes to DrawLab are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers are explained in the [README](README.md#versions).
 
-## [Unreleased]
+## [1.0.0] - 2026-12-23
 
-The first public release, planned as 1.0.0.
+The first public release.
 
 ### Added
 
