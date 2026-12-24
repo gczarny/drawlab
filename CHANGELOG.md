@@ -2,6 +2,14 @@
 
 All notable changes to DrawLab are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers are explained in the [README](README.md#versions).
 
+## [1.0.1] - 2026-12-24
+
+### Fixed
+
+- Draw updates are checked more strictly. A draw dated before the one stored before it is refused, and a new draw that a source sends in a broken form is noticed at once instead of staying missing until a later check.
+- A file of the app that could not be found is no longer kept by the browser for a year.
+- The gap test of randomness now expects at least five gaps in its last cell too. This matters only for a game that draws more than half of its numbers. No game on the site does, so no result changes.
+
 ## [1.0.0] - 2026-12-23
 
 The first public release.
