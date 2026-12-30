@@ -2,6 +2,16 @@
 
 All notable changes to DrawLab are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers are explained in the [README](README.md#versions).
 
+## [1.2.0] - 2026-12-30
+
+### Added
+
+- The files with the predictions of the models name the versions of NumPy and scikit-learn the models ran with, so anyone can repeat a run with them. A model keeps its version, and its live results, when these libraries are upgraded. Files published before stay as they were, and their hashes still match.
+
+### Changed
+
+- The test of the models against the past follows one plan, the same for every game and every model: a warm-up of 200 draws, then every later draw, training again every 50 draws, and 5 tickets for each draw. A test with other settings is never published. The models page shows the test against the past once it has been run with this plan.
+
 ## [1.1.0] - 2026-12-29
 
 ### Added
