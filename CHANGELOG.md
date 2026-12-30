@@ -2,6 +2,21 @@
 
 All notable changes to DrawLab are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers are explained in the [README](README.md#versions).
 
+## [1.1.0] - 2026-12-29
+
+### Added
+
+- The site offers to install itself as an app the first time the browser keeps it on the device. In Chrome, Edge and Samsung Internet the button opens the browser's own install dialog; on an iPhone or an iPad it shows how to add the site to the home screen. A button in the footer offers the same at any time. An installed app shows neither, and the offer replaces the notice that the site works offline.
+
+### Changed
+
+- When the sums of a game span a wide range, the chart of sums groups them into at most 40 bars, so each bar can be pointed at on a phone. The table under the chart still lists every sum, and pointing at a bar no longer draws the whole chart again.
+- One name for the value that chance gives, "wartość oczekiwana" (expected value), on every page, and one word for a number that was drawn. The generator is now called "Generator rzadko wybieranych kombinacji": it picks combinations that few people choose, not combinations that are drawn less often.
+
+### Fixed
+
+- A p-value below 0.001 gets a sentence of its own on the randomness page, and the formula of the models ranking writes it as "< 0.001" instead of in words.
+
 ## [1.0.2] - 2026-12-28
 
 ### Fixed
