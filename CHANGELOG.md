@@ -2,6 +2,12 @@
 
 All notable changes to DrawLab are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers are explained in the [README](README.md#versions).
 
+## [1.2.2] - 2026-12-31
+
+### Fixed
+
+- The generator of rarely picked combinations offers only Lotto, Mini Lotto and Eurojackpot, the games in which the prize of the highest tier is divided among the winners. In the other games the prizes are set amounts, so a combination that few people choose changes almost nothing there. The page says so.
+
 ## [1.2.1] - 2026-12-30
 
 ### Changed
