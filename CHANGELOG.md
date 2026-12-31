@@ -2,6 +2,12 @@
 
 All notable changes to DrawLab are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers are explained in the [README](README.md#versions).
 
+## [1.2.1] - 2026-12-30
+
+### Changed
+
+- The catalog of games says for every game whether the prize of its highest tier is divided among the winners or is a set amount, as the operator's rules in force today say. The generator of rarely picked tickets will use it in the next release.
+
 ## [1.2.0] - 2026-12-30
 
 ### Added
