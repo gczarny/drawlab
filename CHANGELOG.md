@@ -2,6 +2,12 @@
 
 All notable changes to DrawLab are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers are explained in the [README](README.md#versions).
 
+## [1.3.0] - 2027-01-01
+
+### Added
+
+- An English version of the site at drawlab.org/en/. A link in the header of every page opens the same page in the other language; the site does not remember the choice and does not follow the language of the browser. Dates and numbers on the English pages follow British usage. The privacy policy and the terms in English are translations, and the Polish versions bind. An installed app opens in Polish, and the same link switches it to English.
+
 ## [1.2.2] - 2026-12-31
 
 ### Fixed

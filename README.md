@@ -2,7 +2,7 @@
 
 > Draw history, statistics and openly scored prediction models for number lotteries.
 
-**Website: [drawlab.org](https://drawlab.org)** (in Polish for now)
+**Website: [drawlab.org](https://drawlab.org)** in Polish, and [drawlab.org/en](https://drawlab.org/en/) in English
 
 DrawLab is a free website about number lotteries. It shows the full draw history of each game, statistics and tests of randomness computed from that history, and prediction models whose results are checked in public after every draw against tickets filled in at random.
 
